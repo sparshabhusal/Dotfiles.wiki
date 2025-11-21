@@ -30,8 +30,10 @@
 | <kbd>ALT + D</kbd>                     | Open Discord                          |
 | <kbd>ALT + S</kbd>                     | Open Spotify                          |
 
-## 🖼️ Wallpaper Switcher
+## 🖼️ Wallpaper Switcher & Script Launcher & Menu
 
 | Keybind                               | Action                                |
 |--------------------------------------|--------------------------------------|
 | <kbd>Super + W</kbd>                  | Wallpaper Switcher                    |
+| <kbd>Super + S</kbd>                  | Script Launcher                       |
+| <kbd>Super + Shift + M</kbd>          | Menu                                  |
